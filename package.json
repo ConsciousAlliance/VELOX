@@ -1,0 +1,41 @@
+{
+  "name": "velox-market",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm prisma generate && next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed": "pnpm prisma db seed"
+  },
+  "prisma": {
+    "seed": "ts-node prisma/seed.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.0.0",
+    "bcryptjs": "^2.4.3",
+    "framer-motion": "^10.12.16",
+    "lucide-react": "^0.270.0",
+    "next": "14.0.0",
+    "next-auth": "^4.24.3",
+    "next-themes": "^0.2.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "shadcn-ui": "latest"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.2",
+    "@types/node": "^20.5.0",
+    "@types/react": "^18.2.6",
+    "@types/react-dom": "^18.2.4",
+    "autoprefixer": "^10.4.14",
+    "eslint": "8.47.0",
+    "eslint-config-next": "14.0.0",
+    "postcss": "^8.4.27",
+    "prisma": "^5.0.0",
+    "tailwindcss": "^3.3.2",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.1"
+  }
+}
